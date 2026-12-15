@@ -13,7 +13,7 @@ I'm still exploring which specific role fits me, but I'm interested in building 
 |---|---|
 | Chaekdami | Built the reward part of a working service's server and collaborated with a team |
 | Pocket Arcade | Built one of the games and the backend for scores and rankings |
-| Machine learning course | Learned how to train and evaluate models with data |
+| Both projects | Set the rules, built with AI, then read and checked the code |
 
 ## Projects
 
