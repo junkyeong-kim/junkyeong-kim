@@ -12,7 +12,6 @@
 | 경험 | 관심 분야와의 연결 |
 |---|---|
 | 책다듬이 | 실제로 동작하는 서비스에서 서버의 보상 파트를 만들고 팀과 협업한 경험 |
-| 웹 이용 AI 도우미 | 사용자의 불편을 찾아 AI 서비스로 기획하고 설계한 경험 |
 | Pocket Arcade | 게임 하나와 점수·랭킹 백엔드를 만든 경험 |
 | 기계학습 수업 | 데이터로 모델을 학습하고 평가하는 과정을 배움 |
 
@@ -33,16 +32,6 @@
 `Java 21` `Spring Boot` `Spring Data JPA` `PostgreSQL` `JUnit`
 
 [보상 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [내 커밋](https://github.com/soo123123/chaekdami/commits/main?author=junkyeong-kim)
-
-### 🧭 어린이·어르신을 위한 웹 이용 AI 도우미
-
-어려운 용어와 복잡한 화면 때문에 웹 이용이 힘든 사람을 돕는 브라우저 확장 프로그램 · 취업과 진로 개인 과제 · **기획·설계 단계**
-
-**맡은 일: 기획과 설계 전체 (개인 과제)**
-
-- 주요 기능: 어려운 용어를 쉬운 말로 바꾸기, 다음에 누를 버튼 안내, 음성 안내, 위험한 화면 경고
-- 개인정보 보호: 비밀번호는 수집하거나 대신 입력하지 않고, 이용 기록은 저장하지 않도록 설계
-- 작성한 문서: 요구사항, 유스케이스, 아키텍처, 화면 흐름, 명명규칙
 
 ### 🎮 Pocket Arcade
 

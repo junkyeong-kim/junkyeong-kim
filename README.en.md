@@ -12,7 +12,6 @@ I'm still exploring which specific role fits me, but I'm interested in building 
 | Experience | How it connects |
 |---|---|
 | Chaekdami | Built the reward part of a working service's server and collaborated with a team |
-| AI web helper | Found a user problem, then planned and designed an AI service for it |
 | Pocket Arcade | Built one of the games and the backend for scores and rankings |
 | Machine learning course | Learned how to train and evaluate models with data |
 
@@ -33,16 +32,6 @@ A mobile app that helps people read regularly through streaks and rewards · Cap
 `Java 21` `Spring Boot` `Spring Data JPA` `PostgreSQL` `JUnit`
 
 [Reward code](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day code](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [My commits](https://github.com/soo123123/chaekdami/commits/main?author=junkyeong-kim)
-
-### 🧭 AI web helper for children and older adults
-
-A browser extension for people who find the web hard to use because of difficult terms and complex screens · Individual assignment for a career course · **Planning and design stage**
-
-**My part: all of the planning and design (individual assignment)**
-
-- Main features: replacing difficult terms with easier words, showing which button to press next, voice guidance, and warnings on risky screens
-- Privacy: designed not to collect or enter passwords, and not to store browsing history
-- Documents: requirements, use cases, architecture, screen flow, and naming rules
 
 ### 🎮 Pocket Arcade
 
