@@ -21,7 +21,7 @@ A mobile app that helps people read regularly through streaks and rewards · Cap
 
 `Java 21` `Spring Boot` `Spring Data JPA` `PostgreSQL` `JUnit`
 
-[Reward code](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day code](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [My commits](https://github.com/soo123123/chaekdami/commits/main?author=honsinsul)
+[Reward code](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day code](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [My commits](https://github.com/soo123123/chaekdami/commits/main?author=junkyeong-kim)
 
 ### 🎮 Pocket Arcade
 

@@ -21,7 +21,7 @@
 
 `Java 21` `Spring Boot` `Spring Data JPA` `PostgreSQL` `JUnit`
 
-[보상 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [내 커밋](https://github.com/soo123123/chaekdami/commits/main?author=honsinsul)
+[보상 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [내 커밋](https://github.com/soo123123/chaekdami/commits/main?author=junkyeong-kim)
 
 ### 🎮 Pocket Arcade
 
