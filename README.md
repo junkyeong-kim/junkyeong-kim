@@ -33,16 +33,21 @@
 
 [보상 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/reward) · [D-day 코드](https://github.com/soo123123/chaekdami/tree/main/backend/src/main/java/com/chaekdami/dday) · [내 커밋](https://github.com/soo123123/chaekdami/commits/main?author=junkyeong-kim)
 
-### 🎮 Pocket Arcade
+### 🎮 [Pocket Arcade](https://github.com/juhyeong0926-fnlv/pocket_arcade/tree/feature/backend/lib)
 
 미니게임 4종을 담은 모바일 앱 · 모바일프로그래밍 팀 프로젝트 · 2026.11 ~ 2026.12 · 비공개 저장소
 
-**맡은 일: 세로 슈팅 게임, Firebase 백엔드**
+**맡은 일: 세로 슈팅 게임 (Unity), 점수·랭킹 백엔드 (Firebase)**
 
-- 슈팅 게임: 이동과 자동 발사, 시간이 지날수록 강해지는 적, 아이템·폭탄·보호막
-- 백엔드: Firebase로 게임 점수 저장과 랭킹
+| 영역 | 구현 내용 |
+|---|---|
+| 슈팅 게임 | 이동·자동 발사, 시간이 지날수록 강해지는 적, 아이템·폭탄·보호막 구현 |
+| 백엔드 | Firebase Authentication(익명 로그인) · Cloud Firestore 기반 점수 저장 및 실시간 랭킹 연동 |
+| 데이터 안정성 | 트랜잭션 기반 점수 갱신 및 Firestore 보안 규칙으로 접근 권한 검증 |
 
-`Unity` `C#` `Flutter` `Firebase`
+`Unity` `C#` `Flutter` `Firebase` `Cloud Firestore`
+
+[백엔드 코드 (`lib`)](https://github.com/juhyeong0926-fnlv/pocket_arcade/tree/feature/backend/lib)
 
 ## AI와 함께 개발하는 방법
 
