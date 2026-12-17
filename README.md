@@ -47,7 +47,7 @@
 
 `Unity` `C#` `Flutter` `Firebase` `Cloud Firestore`
 
-[백엔드 코드 (`lib`)](https://github.com/juhyeong0926-fnlv/pocket_arcade/tree/feature/backend/lib)
+[백엔드 코드](https://github.com/juhyeong0926-fnlv/pocket_arcade/tree/feature/backend/lib)
 
 ## AI와 함께 개발하는 방법
 
