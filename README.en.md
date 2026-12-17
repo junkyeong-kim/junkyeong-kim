@@ -1,6 +1,6 @@
 [한국어](README.md) | **English**
 
-# Hi, I'm Junkyeong Kim 👋
+# Hi, I'm Junkyeong Kim 
 
 I'm a university student learning how to build services through team projects.
 In the fall 2026 semester, I worked on the backend of two team projects.
